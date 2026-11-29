@@ -159171,11 +159171,11 @@ a6(){var s=$.aD(),r=$.x,q=(r==null?$.x=$.a9():r).V("[DEFAULT]")
 A.S(q,$.aq(),!0)
 return new A.Xv(new A.a2w(new A.a8T()),new A.bX(B.aR,s),new A.bX(B.aR,s),new A.lx(A.aw(new A.a6(q))))}}
 A.Xv.prototype={
-nr(){var s=0,r=A.p(t.H),q,p=2,o=[],n=this,m,l,k,j,i,h,g,f,e,d,c,b,a,a0,a1,a2,a3,a4,a5,a6,a7,a8,a9,b0,b1,b2,b3,b4,b5,b6,b7,b8,b9,c0,c1,c2,c3,c4,c5,c6,c7,c8,c9,d0,d1,d2,d3,d4,d5,d6
-var $async$nr=A.l(function(d7,d8){if(d7===1){o.push(d8)
-s=p}for(;;)switch(s){case 0:c8=B.m.Y(n.r.a.a)
-c9=B.m.Y(n.f.a.a)
-if(J.bd(c8)===0||J.bd(c9)===0){n.c.a_(t.q).f.b8(B.bL5)
+nr(){var s=0,r=A.p(t.H),q,p=2,o=[],n=this,m,l,k,j,i,h,g,f,e,d,c,b,a,a0,a1,a2,a3,a4,a5,a6,a7,a8,a9,b0,b1,b2,b3,b4,b5,b6,b7,b8,b9,c0,c1,c2,c3,c4,c5,c6,c7,c8,c9,d0,d1,d2,d3,d4,d5
+var $async$nr=A.l(function(d6,d7){if(d6===1){o.push(d7)
+s=p}for(;;)switch(s){case 0:c7=B.m.Y(n.r.a.a)
+c8=B.m.Y(n.f.a.a)
+if(J.bd(c7)===0||J.bd(c8)===0){n.c.a_(t.q).f.b8(B.bL5)
 s=1
 break}p=4
 b6=n.c
@@ -159184,7 +159184,7 @@ b7=t.z
 A.cU(null,null,!1,null,new A.bmc(),b6,null,!0,b7)
 m=""
 p=8
-b6=[c8,A.h0(c8,null)],b8=0
+b6=[c7,A.h0(c7,null)],b8=0
 case 11:if(!(b8<2)){s=13
 break}l=b6[b8]
 if(l==null){s=12
@@ -159196,7 +159196,7 @@ c1=b9.b.hu(5)
 A.S(c1,$.vG(),!0)
 s=14
 return A.d(new A.ye(b9.a,c1).aS(0),$async$nr)
-case 14:k=d8
+case 14:k=d7
 for(b9=k.gaM(),c1=b9.length,c2=0;c2<b9.length;b9.length===c1||(0,A.E)(b9),++c2){j=b9[c2]
 i=J.cQ(j)
 c3=J.h(i,"real_email")
@@ -159213,16 +159213,16 @@ case 13:p=4
 s=10
 break
 case 8:p=7
-d0=o.pop()
-e=A.Z(d0)
+c9=o.pop()
+e=A.Z(c9)
 A.at().$1("Pre-auth user lookup skipped/failed: "+A.f(e))
 s=10
 break
 case 7:s=4
 break
-case 10:if(J.bd(m)===0)m=A.f(c8)+"@oneb-app.com"
+case 10:if(J.bd(m)===0)m=A.f(c7)+"@oneb-app.com"
 d=null
-c=A.f(c8)+"@oneb-app.com"
+c=A.f(c7)+"@oneb-app.com"
 b=A.a([],t.s)
 if(J.bd(m)!==0&&!J.i(m,c))J.eJ(b,m)
 J.eJ(b,c)
@@ -159237,20 +159237,20 @@ b9=$.x
 c0=(b9==null?$.x=$.a9():b9).V("[DEFAULT]")
 A.S(c0,$.aq(),!0)
 s=22
-return A.d(A.d1(new A.a6(c0)).E7(a1,c9),$async$nr)
-case 22:d=d8
+return A.d(A.d1(new A.a6(c0)).E7(a1,c8),$async$nr)
+case 22:d=d7
 s=17
 break
 p=4
 s=21
 break
 case 19:p=18
-d1=o.pop()
-b9=A.Z(d1)
+d0=o.pop()
+b9=A.Z(d0)
 if(b9 instanceof A.pc){a2=b9
 a0=a2
 A.at().$1("Sign-in failed for "+A.f(a1)+" => code="+a2.c)
-if(a2.c==="wrong-password"||a2.c==="too-many-requests")throw d1}else throw d1
+if(a2.c==="wrong-password"||a2.c==="too-many-requests")throw d0}else throw d0
 s=21
 break
 case 18:s=4
@@ -159271,7 +159271,7 @@ b6=$.aq()
 A.S(c0,b6,!0)
 s=27
 return A.d(A.aw(new A.a6(c0)).H("users").a1(a3).aS(0),$async$nr)
-case 27:a4=d8
+case 27:a4=d7
 s=!a4.gdE()?28:29
 break
 case 28:b9=$.x
@@ -159279,26 +159279,25 @@ c0=(b9==null?$.x=$.a9():b9).V("[DEFAULT]")
 A.S(c0,b6,!0)
 b9=A.aw(new A.a6(c0)).H("users").a1(a3)
 c1=m
-c3=J.i(c8,"30285")
-c5=$.bP().bl()
-c5=A.eQ(A.q(["union_id",c8,"real_email",c1,"verification_status","approved","is_admin",c3,"created_at",new A.aM(c5,c5),"has_received_welcome",!1],b,b7))
-c5.toString
+c3=$.bP().bl()
+c3=A.eQ(A.q(["union_id",c7,"real_email",c1,"verification_status","pending","is_admin",!1,"created_at",new A.aM(c3,c3),"has_received_welcome",!1],b,b7))
+c3.toString
 s=30
-return A.d(b9.a.fJ(0,c5,null),$async$nr)
-case 30:c5=$.x
-c0=(c5==null?$.x=$.a9():c5).V("[DEFAULT]")
+return A.d(b9.a.fJ(0,c3,null),$async$nr)
+case 30:c3=$.x
+c0=(c3==null?$.x=$.a9():c3).V("[DEFAULT]")
 A.S(c0,b6,!0)
 s=31
 return A.d(A.aw(new A.a6(c0)).H("users").a1(a3).aS(0),$async$nr)
-case 31:a4=d8
-case 29:c6=t.nA.a(J.cQ(a4))
-a5=c6==null?A.A(b,b7):c6
+case 31:a4=d7
+case 29:c5=t.nA.a(J.cQ(a4))
+a5=c5==null?A.A(b,b7):c5
 p=4
 s=26
 break
 case 24:p=23
-d2=o.pop()
-a6=A.Z(d2)
+d1=o.pop()
+a6=A.Z(d1)
 A.at().$1("Post-auth user doc fetch failed: "+A.f(a6))
 s=26
 break
@@ -159315,24 +159314,24 @@ b6=$.x
 c0=(b6==null?$.x=$.a9():b6).V("[DEFAULT]")
 A.S(c0,$.aq(),!0)
 b6=A.aw(new A.a6(c0))
-d6=b
+d5=b
 s=38
 return A.d(new A.nK(b6).Rp(a3,a7.a),$async$nr)
-case 38:d6.a=d8
+case 38:d5.a=d7
 p=4
 s=37
 break
 case 35:p=34
-d3=o.pop()
-a8=A.Z(d3)
+d2=o.pop()
+a8=A.Z(d2)
 A.at().$1("Ban fine request lookup failed: "+A.f(a8))
 s=37
 break
 case 34:s=4
 break
 case 37:b6=d.gJH()
-c7=b6==null?null:b6.a.c.a.b
-a9=c7==null?m:c7
+c6=b6==null?null:b6.a.c.a.b
+a9=c6==null?m:c6
 b6=$.x
 c0=(b6==null?$.x=$.a9():b6).V("[DEFAULT]")
 A.S(c0,$.aq(),!0)
@@ -159343,7 +159342,7 @@ if(b6==null){s=1
 break}A.av(b6,!0).f_()
 b6=n.c
 b6.toString
-A.Qt(b6,A.eh(new A.bmd(b,a3,a9,c9),null,b7),new A.bme())
+A.Qt(b6,A.eh(new A.bmd(b,a3,a9,c8),null,b7),new A.bme())
 s=1
 break
 case 33:p=41
@@ -159353,8 +159352,8 @@ case 44:p=4
 s=43
 break
 case 41:p=40
-d4=o.pop()
-b0=A.Z(d4)
+d3=o.pop()
+b0=A.Z(d3)
 A.at().$1("Wallet init failed (non-blocking): "+A.f(b0))
 s=43
 break
@@ -159366,8 +159365,8 @@ break}A.av(b,!0).f_()
 b1=J.mF(a5,"is_admin")&&J.h(a5,"is_admin")
 b2=J.mF(a5,"verification_status")?J.h(a5,"verification_status"):"pending"
 s=45
-return A.d(n.e.DY(c8,c9),$async$nr)
-case 45:b=b1&&J.i(c8,"30285")
+return A.d(n.e.DY(c7,c8),$async$nr)
+case 45:b=b1&&J.i(c7,"30285")
 b6=n.c
 if(b){b6.toString
 A.Qt(b6,A.eh(new A.bmf(),null,b7),new A.bmg())}else{b6.toString
@@ -159375,8 +159374,8 @@ A.Qt(b6,A.eh(new A.bmh(b2),null,b7),new A.bmi())}p=2
 s=6
 break
 case 4:p=3
-d5=o.pop()
-b=A.Z(d5)
+d4=o.pop()
+b=A.Z(d4)
 if(b instanceof A.pc){b3=b
 b=n.c
 if(b!=null){A.av(b,!0).f_()
