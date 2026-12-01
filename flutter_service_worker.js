@@ -9,7 +9,7 @@ const RESOURCES = {"assets/AssetManifest.bin": "75a614666d3b98f5ff20972babfeef37
 "assets/assets/fonts/Cairo-Regular.ttf": "5dacd3d88fa294c5c6263d4041a34935",
 "assets/assets/images/aneeb_logo.jpg": "73aa0be74a864fd136d7c26948d495a8",
 "assets/FontManifest.json": "4f37a5863611f9c77a8fe938c7a14313",
-"assets/fonts/MaterialIcons-Regular.otf": "7d7526fabeff650b275296366846131b",
+"assets/fonts/MaterialIcons-Regular.otf": "b78b5dec52ab2c296d3f0b413c8985ee",
 "assets/NOTICES": "fa3c0d997133539063bfc27ffaee4a84",
 "assets/packages/cupertino_icons/assets/CupertinoIcons.ttf": "33b7d9392238c04c131b6ce224e13711",
 "assets/packages/syncfusion_flutter_pdfviewer/assets/fonts/RobotoMono-Regular.ttf": "5b04fdfec4c8c36e8ca574e40b7148bb",
@@ -42,19 +42,19 @@ const RESOURCES = {"assets/AssetManifest.bin": "75a614666d3b98f5ff20972babfeef37
 "favicon.png": "46b08390de20e2578badbe4c87aefa12",
 "firebase-messaging-sw.js": "a0edf8a06a11bfbc7f40169a8fcd07af",
 "flutter.js": "24bc71911b75b5f8135c949e27a2984e",
-"flutter_bootstrap.js": "55717774b89a8036c5b1afd5bc6c601e",
+"flutter_bootstrap.js": "664c9ac60a8a27f295ece54f7f7fc737",
 "icons/Icon-192.png": "58ab795500de215cfe5a01566187364a",
 "icons/Icon-512.png": "15e7f672db80c5b60dc7a543e3f430d5",
 "icons/Icon-maskable-192.png": "805ee83822e8bea48d8fd427cd913b88",
 "icons/Icon-maskable-512.png": "73aa0be74a864fd136d7c26948d495a8",
 "index.html": "ea54c590692044bf6795fda9869fe63b",
 "/": "ea54c590692044bf6795fda9869fe63b",
-"main.dart.js": "6e1abffe6c5c10c3ad97a76bab4e7d6b",
+"main.dart.js": "81f809680a82eaca59c5c78c2d62f54c",
 "manifest.json": "5e02bc7d926c1713735360d7ce821d9e",
 "privacy/index.html": "0ae67fb69c3e8ef5c88f9fb6a0153ebf",
 "robots.txt": "76004b07029d2a6d50814aa177943c49",
 "sitemap.xml": "eab4938879d7c336e8f807156fd95010",
-"version.json": "138389335b854fb844dc3db6e3f4a832"};
+"version.json": "1301d46e967b883a5836e1879ddaa253"};
 // The application shell files that are downloaded before a service worker can
 // start.
 const CORE = ["main.dart.js",
