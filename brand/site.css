@@ -193,6 +193,9 @@
 .site .store.is-live:hover { transform: translateY(-1px); border-color: #c9e07a; }
 .site .store.is-live .logo { color: #a4c639; }
 .site .store.is-live .tag { background: #a4c639; color: #0b1a03; }
+/* شارة متجر متاحة بنسخة مبكرة: بحجم شارات المتجرين نفسه، قابلة للضغط، وعلامتها خضراء */
+.site a.store.is-open:hover { transform: translateY(-1px); border-color: rgba(255, 255, 255, 0.62); }
+.site .store.is-open .tag { background: #a4c639; color: #0b1a03; }
 .site .aside-card .store-line { display: flex; align-items: center; gap: 10px; margin-bottom: 8px; }
 .site .aside-card .store-line .logo { width: 22px; height: 22px; flex: none; color: var(--navy); }
 .site .aside-card .store-line b { color: var(--navy); flex: 1; }
@@ -590,6 +593,7 @@
   background: var(--navy); color: var(--gold); font-weight: 800;
 }
 .site .num-list b { color: var(--navy); }
+.site .num-list .btn { --h: 44px; display: flex; width: fit-content; margin-top: 10px; }
 .site .tiles { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; margin: 6px 0 16px; }
 .site .tile { padding: 18px; border-radius: 18px; background: #fff; border: 1px solid var(--line); box-shadow: var(--shadow-sm); }
 .site .tile h3 { margin: 0 0 4px; font-size: 16.5px; }
