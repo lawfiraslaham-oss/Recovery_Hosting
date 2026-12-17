@@ -2,3 +2,4 @@ User-agent: *
 Allow: /
 
 Sitemap: https://oneb-app.com/sitemap.xml
+Sitemap: https://oneb-app.com/lex/sitemap.xml
