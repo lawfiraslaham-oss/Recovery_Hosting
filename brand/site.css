@@ -529,6 +529,7 @@
 .site .band h2 { font-size: clamp(25px, 3vw, 36px); font-weight: 800; line-height: 1.45; }
 .site .band p { color: rgba(255, 255, 255, 0.8); margin: 10px auto 0; max-width: 620px; font-size: 16.5px; }
 .site .band .cta { justify-content: center; }
+.site .lex-cta { justify-content: center; margin-top: 0; }
 
 /* ───────────── التذييل ───────────── */
 .site .site-footer { margin-top: 86px; background: var(--navy-950); color: rgba(255, 255, 255, 0.72); padding: 56px 0 26px; font-size: 14.5px; }
